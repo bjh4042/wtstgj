@@ -532,6 +532,28 @@
         136
       ],
       "footX": 27
+    },
+    "C1R.png": {
+      "sha256": "f44289344e52d0c1176b22a758f30a5a890c0c1bf8a2985e622a8c46ff9b6b7c",
+      "bytes": 9832,
+      "size": [
+        70,
+        96
+      ],
+      "footX": 35,
+      "note": "gpt2: C1 with only the arrow flipped (docs-0.5/이정표_추가/sign-geojemyeon-dundeok-right.png) — R6 east end"
+    }
+  },
+  "extraFiles": {
+    "EV1.png": {
+      "sha256": "d127e2fa6c4bbfd9f0e7db6025e3da684c7ab86424e3f9ffe19e5ffc80a01d4e",
+      "bytes": 7082,
+      "size": [
+        56,
+        96
+      ],
+      "footX": 28,
+      "from": "docs-0.5/hwpx_그림요청/사건기록_표지판/SIGN_CASE_RECORD.png (mapart1: alpha box trimmed, 96 px tall; the 사건 기록 board)"
     }
   }
 }

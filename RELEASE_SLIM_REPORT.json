@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r945",
- "files": 1639,
- "inMB": 1523.6,
- "outMB": 569,
+ "from": "build-portable-integrated-r1230",
+ "files": 1761,
+ "inMB": 1664.7,
+ "outMB": 623.9,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -1526,70 +1526,70 @@
   {
    "file": "s1-field-native/stream.png",
    "mb": 38.2,
-   "bytes": 40045678,
+   "bytes": 40061687,
    "servedAs": "s1-field-native/stream.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/wetland.png",
    "mb": 12.6,
-   "bytes": 13255612,
+   "bytes": 13253093,
    "servedAs": "s1-field-native/wetland.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/finalhub.png",
    "mb": 3.5,
-   "bytes": 3624691,
+   "bytes": 3629415,
    "servedAs": "s1-field-native/finalhub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s9hub.png",
    "mb": 7.4,
-   "bytes": 7736834,
+   "bytes": 7719044,
    "servedAs": "s1-field-native/s9hub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s5hub.png",
    "mb": 15.5,
-   "bytes": 16218516,
+   "bytes": 16209621,
    "servedAs": "s1-field-native/s5hub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s6hub.png",
-   "mb": 20.2,
-   "bytes": 21166043,
+   "mb": 20.1,
+   "bytes": 21117282,
    "servedAs": "s1-field-native/s6hub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s7hub.png",
    "mb": 16.4,
-   "bytes": 17218212,
+   "bytes": 17198893,
    "servedAs": "s1-field-native/s7hub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s8hub.png",
    "mb": 14.4,
-   "bytes": 15099892,
+   "bytes": 15082216,
    "servedAs": "s1-field-native/s8hub.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s9route.png",
    "mb": 6.8,
-   "bytes": 7148097,
+   "bytes": 7159490,
    "servedAs": "s1-field-native/s9route.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s9park.png",
    "mb": 6.2,
-   "bytes": 6528098,
+   "bytes": 6521025,
    "servedAs": "s1-field-native/s9park.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1603,63 +1603,63 @@
   {
    "file": "s1-field-native/postisland.png",
    "mb": 7.7,
-   "bytes": 8062076,
+   "bytes": 8062592,
    "servedAs": "s1-field-native/postisland.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s5farm.png",
    "mb": 7.1,
-   "bytes": 7461035,
+   "bytes": 7461796,
    "servedAs": "s1-field-native/s5farm.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s5stream.png",
    "mb": 7.8,
-   "bytes": 8191554,
+   "bytes": 8192181,
    "servedAs": "s1-field-native/s5stream.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s5dome.png",
    "mb": 7.1,
-   "bytes": 7476624,
+   "bytes": 7445717,
    "servedAs": "s1-field-native/s5dome.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s6forest.png",
    "mb": 7.8,
-   "bytes": 8175267,
+   "bytes": 8175479,
    "servedAs": "s1-field-native/s6forest.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s7cliff.png",
    "mb": 7,
-   "bytes": 7348727,
+   "bytes": 7346173,
    "servedAs": "s1-field-native/s7cliff.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s7valley.png",
    "mb": 7.2,
-   "bytes": 7529442,
+   "bytes": 7534057,
    "servedAs": "s1-field-native/s7valley.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s7coast.png",
    "mb": 7.4,
-   "bytes": 7725920,
+   "bytes": 7725857,
    "servedAs": "s1-field-native/s7coast.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s1-field-native/s8gujora.png",
    "mb": 8,
-   "bytes": 8418998,
+   "bytes": 8408779,
    "servedAs": "s1-field-native/s8gujora.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1673,7 +1673,7 @@
   {
    "file": "s1-field-native/s5gym.png",
    "mb": 4,
-   "bytes": 4243628,
+   "bytes": 4243363,
    "servedAs": "s1-field-native/s5gym.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1694,7 +1694,7 @@
   {
    "file": "s1-field-native/s8gym.png",
    "mb": 3.7,
-   "bytes": 3892075,
+   "bytes": 3893313,
    "servedAs": "s1-field-native/s8gym.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1708,7 +1708,7 @@
   {
    "file": "s1-field-native/postforest.png",
    "mb": 7.6,
-   "bytes": 7950986,
+   "bytes": 7952173,
    "servedAs": "s1-field-native/postforest.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1722,7 +1722,7 @@
   {
    "file": "s1-field-native/postgarden.png",
    "mb": 6.3,
-   "bytes": 6572163,
+   "bytes": 6571675,
    "servedAs": "s1-field-native/postgarden.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1736,7 +1736,7 @@
   {
    "file": "s1-field-native/s1brackish.png",
    "mb": 7.4,
-   "bytes": 7729623,
+   "bytes": 7729215,
    "servedAs": "s1-field-native/s1brackish.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1757,7 +1757,7 @@
   {
    "file": "s1-field-native/s3okpo.png",
    "mb": 7.4,
-   "bytes": 7783271,
+   "bytes": 7786801,
    "servedAs": "s1-field-native/s3okpo.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1771,7 +1771,7 @@
   {
    "file": "s1-field-native/s4powpark.png",
    "mb": 7.2,
-   "bytes": 7505600,
+   "bytes": 7524202,
    "servedAs": "s1-field-native/s4powpark.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1790,44 +1790,107 @@
    "reason": "webp copy present, sha matches"
   },
   {
+   "file": "s1-field-native/r1route.png",
+   "mb": 6.5,
+   "bytes": 6828077,
+   "servedAs": "s1-field-native/r1route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r2route.png",
+   "mb": 6.7,
+   "bytes": 7051587,
+   "servedAs": "s1-field-native/r2route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r3route.png",
+   "mb": 6.8,
+   "bytes": 7157367,
+   "servedAs": "s1-field-native/r3route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r4route.png",
+   "mb": 7.5,
+   "bytes": 7813730,
+   "servedAs": "s1-field-native/r4route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r5route.png",
+   "mb": 6.8,
+   "bytes": 7083786,
+   "servedAs": "s1-field-native/r5route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r6route.png",
+   "mb": 7.3,
+   "bytes": 7609005,
+   "servedAs": "s1-field-native/r6route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r7route.png",
+   "mb": 6.8,
+   "bytes": 7103542,
+   "servedAs": "s1-field-native/r7route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r8route.png",
+   "mb": 6.9,
+   "bytes": 7269864,
+   "servedAs": "s1-field-native/r8route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
+   "file": "s1-field-native/r10route.png",
+   "mb": 7.1,
+   "bytes": 7485636,
+   "servedAs": "s1-field-native/r10route.webp",
+   "reason": "webp copy present, sha matches"
+  },
+  {
    "file": "native-restoration/s1-open.png",
    "mb": 38.2,
-   "bytes": 40045678,
+   "bytes": 40061687,
    "servedAs": "native-restoration/s1-open.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s2-native/town.png",
-   "mb": 17.7,
-   "bytes": 18512464,
+   "mb": 17.6,
+   "bytes": 18499789,
    "servedAs": "s2-native/town.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s2-native/hill.png",
    "mb": 11.6,
-   "bytes": 12178541,
+   "bytes": 12175972,
    "servedAs": "s2-native/hill.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s3-native/town.png",
-   "mb": 8,
-   "bytes": 8394614,
+   "mb": 7.9,
+   "bytes": 8333097,
    "servedAs": "s3-native/town.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "s4-native/town.png",
-   "mb": 12.3,
-   "bytes": 12861147,
+   "mb": 23,
+   "bytes": 24074336,
    "servedAs": "s4-native/town.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "native-restoration/prologue.png",
    "mb": 7.4,
-   "bytes": 7738306,
+   "bytes": 7725615,
    "servedAs": "native-restoration/prologue.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1847,15 +1910,15 @@
   },
   {
    "file": "kangmin-native/open.png",
-   "mb": 2.6,
-   "bytes": 2748323,
+   "mb": 2.9,
+   "bytes": 3068903,
    "servedAs": "kangmin-native/open.webp",
    "reason": "webp copy present, sha matches"
   },
   {
    "file": "kangmin-native/closed.png",
-   "mb": 2.6,
-   "bytes": 2772185,
+   "mb": 3,
+   "bytes": 3095921,
    "servedAs": "kangmin-native/closed.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -2035,6 +2098,13 @@
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_F_RUN.png",
+   "mb": 0.4,
+   "bytes": 438340,
+   "servedAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_F_RUN.png",
+   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
+  },
+  {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE.png",
    "mb": 0.1,
    "bytes": 125211,
@@ -2046,6 +2116,13 @@
    "mb": 0.3,
    "bytes": 364896,
    "servedAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE_R108C.png",
+   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_M_RUN.png",
+   "mb": 0.4,
+   "bytes": 405630,
+   "servedAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_M_RUN.png",
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
@@ -5581,10 +5658,10 @@
  "over25MB": [],
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
-  "lossy": 23,
-  "lossless": 228,
-  "fromMB": 97.4,
-  "toMB": 52,
+  "lossy": 33,
+  "lossless": 252,
+  "fromMB": 113.8,
+  "toMB": 56.4,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -6691,6 +6768,12 @@
     "to": 79910
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r77/bag-berries.png",
+    "mode": "lossless",
+    "from": 94015,
+    "to": 80902
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r77/bag-items.png",
     "mode": "lossless",
     "from": 98176,
@@ -6853,10 +6936,100 @@
     "to": 69968
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/kangmin-current-patch.png",
+    "mode": "lossless",
+    "from": 655855,
+    "to": 593784
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s5gym-holes-patch.png",
+    "mode": "lossless",
+    "from": 400449,
+    "to": 336148
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s6gym-boulder-socketed.png",
+    "mode": "lossless",
+    "from": 98135,
+    "to": 83574
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s6gym-boulder.png",
+    "mode": "lossless",
+    "from": 41911,
+    "to": 36892
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s6gym-socket-empty.png",
+    "mode": "lossless",
+    "from": 93805,
+    "to": 80506
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s7gym-vent-arrow.png",
+    "mode": "lossless",
+    "from": 77146,
+    "to": 70310
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s7gym-vent-off.png",
+    "mode": "lossless",
+    "from": 58893,
+    "to": 52764
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s7gym-vent-on-1.png",
+    "mode": "lossless",
+    "from": 76599,
+    "to": 70010
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-gym-gimmicks/s7gym-vent-on-2.png",
+    "mode": "lossless",
+    "from": 76928,
+    "to": 69996
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_antidote.png",
     "mode": "lossless",
     "from": 57881,
     "to": 52836
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_gardenia.png",
+    "mode": "lossless",
+    "from": 67399,
+    "to": 61946
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_kiwi.png",
+    "mode": "lossless",
+    "from": 60755,
+    "to": 54272
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_mulberry.png",
+    "mode": "lossless",
+    "from": 67633,
+    "to": 58188
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_raspberry.png",
+    "mode": "lossless",
+    "from": 70911,
+    "to": 65386
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_wildgrape.png",
+    "mode": "lossless",
+    "from": 72781,
+    "to": 64156
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_berry_yuzu.png",
+    "mode": "lossless",
+    "from": 65538,
+    "to": 62230
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_eco_dex.png",
@@ -6911,6 +7084,30 @@
     "mode": "lossless",
     "from": 79269,
     "to": 67070
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_evo_bamboo_node.png",
+    "mode": "lossless",
+    "from": 56240,
+    "to": 52570
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_evo_black_pebble.png",
+    "mode": "lossless",
+    "from": 50506,
+    "to": 47590
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_evo_camellia.png",
+    "mode": "lossless",
+    "from": 71123,
+    "to": 66260
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_evo_seabreeze_feather.png",
+    "mode": "lossless",
+    "from": 53820,
+    "to": 48004
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_full_heal.png",
@@ -7009,6 +7206,18 @@
     "to": 47022
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-lamps/lamp-day.png",
+    "mode": "lossless",
+    "from": 14680,
+    "to": 11450
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-lamps/lamp-night.png",
+    "mode": "lossless",
+    "from": 14638,
+    "to": 11616
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-lamps/prologue-lamps.png",
     "mode": "lossless",
     "from": 24979,
@@ -7027,10 +7236,70 @@
     "to": 208226
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/home-1f.night.png",
+    "mode": "lossy",
+    "from": 1292920,
+    "to": 145332
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/home-2f.night.png",
+    "mode": "lossy",
+    "from": 1268160,
+    "to": 152924
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/lab.night.png",
+    "mode": "lossy",
+    "from": 1631894,
+    "to": 154662
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/library.night.png",
+    "mode": "lossy",
+    "from": 1647588,
+    "to": 172652
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/terminal.night.png",
+    "mode": "lossy",
+    "from": 1221971,
+    "to": 95930
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/terminal.png",
     "mode": "lossy",
     "from": 1605934,
     "to": 119564
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/village-1.night.png",
+    "mode": "lossy",
+    "from": 1465336,
+    "to": 181762
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/village-2.night.png",
+    "mode": "lossy",
+    "from": 1259016,
+    "to": 135664
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/village-3.night.png",
+    "mode": "lossy",
+    "from": 1453027,
+    "to": 188850
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/village-4.night.png",
+    "mode": "lossy",
+    "from": 1477635,
+    "to": 209592
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-rooms/village-5.night.png",
+    "mode": "lossy",
+    "from": 1091687,
+    "to": 141820
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-vfx/BUG_SWARM.png",
@@ -7075,16 +7344,28 @@
     "to": 62012
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/world/internal-interiors/reuse/center/assets/room.night.png",
+    "mode": "lossless",
+    "from": 408042,
+    "to": 367286
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/world/internal-interiors/reuse/center/assets/room.png",
     "mode": "lossy",
-    "from": 554575,
-    "to": 52602
+    "from": 544909,
+    "to": 52608
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/world/internal-interiors/reuse/shop/cashier.png",
     "mode": "lossless",
     "from": 40803,
     "to": 38242
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/world/internal-interiors/reuse/shop/room.night.png",
+    "mode": "lossless",
+    "from": 686561,
+    "to": 635526
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/world/internal-interiors/reuse/shop/room.png",
@@ -7214,8 +7495,8 @@
  },
  "moduleTwins": {
   "note": "module-side copies whose root twin is shipped and that no resolver can request (r885); size = build bytes",
-  "count": 514,
-  "mb": 173.2,
+  "count": 516,
+  "mb": 174,
   "notUnderstood": [],
   "files": [
    {
@@ -7259,6 +7540,11 @@
     "bytes": 394629
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_F_RUN.png",
+    "keptAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_F_RUN.png",
+    "bytes": 438340
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE.png",
     "keptAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE.png",
     "bytes": 125211
@@ -7267,6 +7553,11 @@
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE_R108C.png",
     "keptAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_M_BASE_R108C.png",
     "bytes": 364896
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BLACKNET_GRUNT_M_RUN.png",
+    "keptAs": "assets/approved-atlases/npc/BLACKNET_GRUNT_M_RUN.png",
+    "bytes": 405630
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/npc/BOMI.png",
