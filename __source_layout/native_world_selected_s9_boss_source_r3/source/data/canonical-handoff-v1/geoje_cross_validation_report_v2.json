@@ -161,8 +161,8 @@
       "size_bytes": 53626
     },
     "geoje_encounter_master_v2_3.json": {
-      "sha256": "eb1fc73300e52e6005f7c107fb39ff56466aa4ab1e731881513b71b7b4b7768c",
-      "size_bytes": 270912
+      "sha256": "c05a88cc62cae16b79ab2ee2c0dc00abd4cfb6268949f4ff5e7a4acff3b0d358",
+      "size_bytes": 270910
     },
     "geoje_online_battle_master_v1.json": {
       "sha256": "55bb1b54497c6310bd775bea256cec369016082d51bbe1c07fee1088d44447e3",
@@ -216,7 +216,7 @@
     {
       "id": "COPYRIGHT_ASSET_AUDIT",
       "status": "HOLD",
-      "required": "Confirm no copied Pokémon GBA ROM sprites/music or other reference-only copyrighted game assets ship in the release build."
+      "required": "Confirm no third-party copyrighted sprites, music or other reference-only assets ship in the release build."
     }
   ],
   "errors": [],

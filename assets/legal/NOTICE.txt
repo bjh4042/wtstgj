@@ -70,7 +70,7 @@ SHA-256: 0507b3802d6e4a4088bffbf6a9d423d1df45327320ff723ab153455ca748cd43
 - 일반 트레이너(trainer): ost-14.mp3
 - 라이벌(rival): ost-15.mp3
 - 체육관 관장(gym-leader): ost-16.mp3
-- 사천왕(elite): ost-17.mp3
+- 네 수호자(elite): ost-17.mp3
 - 명시적으로 확인된 전설 조우(legendary): ost-18.mp3
 - champion 및 post-yeji: 이 라우팅 표에는 지정 파일이 없습니다. 임의의 곡을 배정하지 않습니다.
 

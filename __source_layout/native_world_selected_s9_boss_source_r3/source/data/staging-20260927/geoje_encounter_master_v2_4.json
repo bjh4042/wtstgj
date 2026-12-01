@@ -17,7 +17,7 @@
     "status": "SYNCHRONIZED_STAGING__ROAMING_NODES_PENDING",
     "apply_to_engine": false,
     "production_gate": "integrated gameplay/device QA required before production engine lock",
-    "sourceSha256": "eb1fc73300e52e6005f7c107fb39ff56466aa4ab1e731881513b71b7b4b7768c",
+    "sourceSha256": "c05a88cc62cae16b79ab2ee2c0dc00abd4cfb6268949f4ff5e7a4acff3b0d358",
     "policyId": "AQUATIC_POLICY_A_V1"
   },
   "design_rules": {
@@ -125,7 +125,7 @@
     "special_acquisition_rule": {
       "npc_trade": "전용 3계통은 랜덤 야생 0%. 요구종은 선행 획득 가능.",
       "landmark": "지정 랜드마크에서만 첫 고정 조우. 포획 실패 시 재조우.",
-      "research_bond": "보호·관찰 설계 종은 몬스터볼 대신 연구/관찰 후 동행 등록.",
+      "research_bond": "보호·관찰 설계 종은 볼 포획 대신 연구/관찰 후 동행 등록.",
       "real_world_status": "법적 보호지위·세부 자생좌표는 별도 공식검증 전까지 확정 문구로 사용하지 않음."
     },
     "history_rule": "포로수용소·흥남철수의 역사 핵심구역은 전투/포획/퀴즈 없이 탐색·비전투 공간 퍼즐만 사용하고, 외곽 자연·공원 구역은 소수 일반전과 야생 조우를 허용한다.",
