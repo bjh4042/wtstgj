@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1399",
- "files": 1775,
- "inMB": 1705.1,
- "outMB": 647.7,
+ "from": "build-portable-integrated-r1400",
+ "files": 1773,
+ "inMB": 1706.7,
+ "outMB": 646.4,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -320,9 +320,37 @@
    "reason": "replaced sprite sheet — its name appears nowhere in the build"
   },
   {
+   "file": "assets/approved-atlases/species/SPECIES_148_IP.png",
+   "mb": 0.5,
+   "bytes": 557185,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
    "file": "assets/approved-atlases/species/SPECIES_148_R108.png",
    "mb": 0.5,
    "bytes": 501683,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "assets/approved-atlases/species/SPECIES_149_C.png",
+   "mb": 0.6,
+   "bytes": 666547,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "assets/approved-atlases/species/SPECIES_150_C.png",
+   "mb": 0.5,
+   "bytes": 542092,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "assets/approved-atlases/species/SPECIES_151_C.png",
+   "mb": 0.4,
+   "bytes": 427203,
    "servedAs": null,
    "reason": "replaced sprite sheet — its name appears nowhere in the build"
   },
@@ -488,9 +516,37 @@
    "reason": "replaced sprite sheet — its name appears nowhere in the build"
   },
   {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_IP.png",
+   "mb": 0.5,
+   "bytes": 557185,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_R108.png",
    "mb": 0.5,
    "bytes": 501683,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_149_C.png",
+   "mb": 0.6,
+   "bytes": 666547,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_150_C.png",
+   "mb": 0.5,
+   "bytes": 542092,
+   "servedAs": null,
+   "reason": "replaced sprite sheet — its name appears nowhere in the build"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_151_C.png",
+   "mb": 0.4,
+   "bytes": 427203,
    "servedAs": null,
    "reason": "replaced sprite sheet — its name appears nowhere in the build"
   },
@@ -4800,10 +4856,10 @@
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
-   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_IP.png",
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_M.png",
    "mb": 0.5,
-   "bytes": 557185,
-   "servedAs": "assets/approved-atlases/species/SPECIES_148_IP.png",
+   "bytes": 507423,
+   "servedAs": "assets/approved-atlases/species/SPECIES_148_M.png",
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
@@ -4814,13 +4870,6 @@
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
-   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_149_C.png",
-   "mb": 0.6,
-   "bytes": 666547,
-   "servedAs": "assets/approved-atlases/species/SPECIES_149_C.png",
-   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
-  },
-  {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_150.png",
    "mb": 0.6,
    "bytes": 586407,
@@ -4828,17 +4877,10 @@
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
-   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_150_C.png",
-   "mb": 0.5,
-   "bytes": 542092,
-   "servedAs": "assets/approved-atlases/species/SPECIES_150_C.png",
-   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
-  },
-  {
-   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_151_C.png",
-   "mb": 0.4,
-   "bytes": 427203,
-   "servedAs": "assets/approved-atlases/species/SPECIES_151_C.png",
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_151_M.png",
+   "mb": 0.3,
+   "bytes": 363503,
+   "servedAs": "assets/approved-atlases/species/SPECIES_151_M.png",
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
@@ -7838,8 +7880,8 @@
  },
  "moduleTwins": {
   "note": "module-side copies whose root twin is shipped and that no resolver can request (r885); size = build bytes",
-  "count": 523,
-  "mb": 177.7,
+  "count": 521,
+  "mb": 176.5,
   "notUnderstood": [],
   "files": [
    {
@@ -9603,9 +9645,9 @@
     "bytes": 369392
    },
    {
-    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_IP.png",
-    "keptAs": "assets/approved-atlases/species/SPECIES_148_IP.png",
-    "bytes": 557185
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_148_M.png",
+    "keptAs": "assets/approved-atlases/species/SPECIES_148_M.png",
+    "bytes": 507423
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_149.png",
@@ -9613,24 +9655,14 @@
     "bytes": 621094
    },
    {
-    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_149_C.png",
-    "keptAs": "assets/approved-atlases/species/SPECIES_149_C.png",
-    "bytes": 666547
-   },
-   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_150.png",
     "keptAs": "assets/approved-atlases/species/SPECIES_150.png",
     "bytes": 586407
    },
    {
-    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_150_C.png",
-    "keptAs": "assets/approved-atlases/species/SPECIES_150_C.png",
-    "bytes": 542092
-   },
-   {
-    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_151_C.png",
-    "keptAs": "assets/approved-atlases/species/SPECIES_151_C.png",
-    "bytes": 427203
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_151_M.png",
+    "keptAs": "assets/approved-atlases/species/SPECIES_151_M.png",
+    "bytes": 363503
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-atlases/species/SPECIES_152_IP.png",
