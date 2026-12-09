@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1408",
- "files": 1773,
- "inMB": 1706.8,
- "outMB": 646.5,
+ "from": "build-portable-integrated-r1413",
+ "files": 1822,
+ "inMB": 1714,
+ "outMB": 653,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6044,9 +6044,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 33,
-  "lossless": 252,
-  "fromMB": 113.8,
-  "toMB": 56.4,
+  "lossless": 292,
+  "fromMB": 120.5,
+  "toMB": 62.3,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -7145,6 +7145,246 @@
     "mode": "lossless",
     "from": 1376604,
     "to": 1282000
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/card-foe.png",
+    "mode": "lossless",
+    "from": 230064,
+    "to": 206656
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/card-mine.png",
+    "mode": "lossless",
+    "from": 276566,
+    "to": 247194
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/choice-panel.png",
+    "mode": "lossless",
+    "from": 302576,
+    "to": 268796
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/choice-row-focus.png",
+    "mode": "lossless",
+    "from": 110893,
+    "to": 100848
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/choice-row.png",
+    "mode": "lossless",
+    "from": 110234,
+    "to": 98192
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-bag-focus.png",
+    "mode": "lossless",
+    "from": 94785,
+    "to": 88108
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-bag.png",
+    "mode": "lossless",
+    "from": 95043,
+    "to": 86652
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-fight-focus.png",
+    "mode": "lossless",
+    "from": 97558,
+    "to": 90042
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-fight.png",
+    "mode": "lossless",
+    "from": 93973,
+    "to": 84346
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-panel.png",
+    "mode": "lossless",
+    "from": 309329,
+    "to": 274964
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-party-focus.png",
+    "mode": "lossless",
+    "from": 97613,
+    "to": 87438
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-party.png",
+    "mode": "lossless",
+    "from": 94090,
+    "to": 83748
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-run-focus.png",
+    "mode": "lossless",
+    "from": 100394,
+    "to": 89050
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/cmd-run.png",
+    "mode": "lossless",
+    "from": 97601,
+    "to": 85694
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/exp-frame.png",
+    "mode": "lossless",
+    "from": 100653,
+    "to": 89832
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/hp-frame.png",
+    "mode": "lossless",
+    "from": 149735,
+    "to": 131868
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/move-disabled.png",
+    "mode": "lossless",
+    "from": 99906,
+    "to": 84460
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/move-focus.png",
+    "mode": "lossless",
+    "from": 94640,
+    "to": 87708
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/move.png",
+    "mode": "lossless",
+    "from": 94333,
+    "to": 84162
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/talk.png",
+    "mode": "lossless",
+    "from": 499030,
+    "to": 450390
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/dpad.png",
+    "mode": "lossless",
+    "from": 434614,
+    "to": 369268
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/key-back.png",
+    "mode": "lossless",
+    "from": 57268,
+    "to": 50388
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/key-ok-focus.png",
+    "mode": "lossless",
+    "from": 65898,
+    "to": 61506
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/key-ok.png",
+    "mode": "lossless",
+    "from": 59345,
+    "to": 52654
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/key.png",
+    "mode": "lossless",
+    "from": 36527,
+    "to": 32152
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/name-panel.png",
+    "mode": "lossless",
+    "from": 880664,
+    "to": 778298
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/name-slot.png",
+    "mode": "lossless",
+    "from": 113676,
+    "to": 102958
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-a-pressed.png",
+    "mode": "lossless",
+    "from": 89633,
+    "to": 76288
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-a.png",
+    "mode": "lossless",
+    "from": 92224,
+    "to": 81012
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-b-pressed.png",
+    "mode": "lossless",
+    "from": 91483,
+    "to": 78826
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-b.png",
+    "mode": "lossless",
+    "from": 96684,
+    "to": 84114
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-menu-pressed.png",
+    "mode": "lossless",
+    "from": 219909,
+    "to": 191150
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-menu.png",
+    "mode": "lossless",
+    "from": 214285,
+    "to": 201444
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-run-pressed.png",
+    "mode": "lossless",
+    "from": 90096,
+    "to": 78480
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-run.png",
+    "mode": "lossless",
+    "from": 91862,
+    "to": 78820
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-tool-pressed.png",
+    "mode": "lossless",
+    "from": 92036,
+    "to": 78588
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/pad-tool.png",
+    "mode": "lossless",
+    "from": 97021,
+    "to": 82262
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/title-btn-focus.png",
+    "mode": "lossless",
+    "from": 186339,
+    "to": 170024
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/title-btn.png",
+    "mode": "lossless",
+    "from": 173354,
+    "to": 152550
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1410/title-panel.png",
+    "mode": "lossless",
+    "from": 669166,
+    "to": 599258
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r77/bag-balls.png",
