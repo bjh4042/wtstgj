@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1413",
- "files": 1822,
- "inMB": 1714,
- "outMB": 653,
+ "from": "build-portable-integrated-r1419",
+ "files": 1833,
+ "inMB": 1715.4,
+ "outMB": 654.4,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -4961,13 +4961,6 @@
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   },
   {
-   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/GRASSLAND.png",
-   "mb": 1.6,
-   "bytes": 1719763,
-   "servedAs": "assets/approved-battle-backgrounds/GRASSLAND.png",
-   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
-  },
-  {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/GYM.png",
    "mb": 1.4,
    "bytes": 1497230,
@@ -6043,10 +6036,10 @@
  "over25MB": [],
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
-  "lossy": 33,
-  "lossless": 292,
-  "fromMB": 120.5,
-  "toMB": 62.3,
+  "lossy": 34,
+  "lossless": 298,
+  "fromMB": 123.1,
+  "toMB": 63.3,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -6763,6 +6756,12 @@
     "to": 152078
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/GRASSLAND.png",
+    "mode": "lossy",
+    "from": 1719763,
+    "to": 153950
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/ROCKY_SHORE.png",
     "mode": "lossy",
     "from": 1725894,
@@ -7385,6 +7384,42 @@
     "mode": "lossless",
     "from": 669166,
     "to": 599258
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/lobby-banner.png",
+    "mode": "lossless",
+    "from": 140005,
+    "to": 123620
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/result-lose.png",
+    "mode": "lossless",
+    "from": 130076,
+    "to": 109796
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/result-win.png",
+    "mode": "lossless",
+    "from": 140208,
+    "to": 124018
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/room-plate.png",
+    "mode": "lossless",
+    "from": 83907,
+    "to": 72024
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/signal-3.png",
+    "mode": "lossless",
+    "from": 43463,
+    "to": 41184
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1417vs/vs-start.png",
+    "mode": "lossless",
+    "from": 450628,
+    "to": 380648
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r77/bag-balls.png",
@@ -8120,8 +8155,8 @@
  },
  "moduleTwins": {
   "note": "module-side copies whose root twin is shipped and that no resolver can request (r885); size = build bytes",
-  "count": 521,
-  "mb": 176.5,
+  "count": 520,
+  "mb": 174.8,
   "notUnderstood": [],
   "files": [
    {
@@ -9958,11 +9993,6 @@
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/CLIFF.png",
     "keptAs": "assets/approved-battle-backgrounds/CLIFF.png",
     "bytes": 1894080
-   },
-   {
-    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/GRASSLAND.png",
-    "keptAs": "assets/approved-battle-backgrounds/GRASSLAND.png",
-    "bytes": 1719763
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/GYM.png",
