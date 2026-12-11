@@ -1,5 +1,5 @@
 {
- "from": "build-portable-integrated-r1422",
+ "from": "build-portable-integrated-r1424",
  "files": 1835,
  "inMB": 1716.3,
  "outMB": 655.1,
@@ -1995,7 +1995,7 @@
   {
    "file": "s2-native/hill.png",
    "mb": 11.6,
-   "bytes": 12175972,
+   "bytes": 12177053,
    "servedAs": "s2-native/hill.webp",
    "reason": "webp copy present, sha matches"
   },
