@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1419",
- "files": 1833,
- "inMB": 1715.4,
- "outMB": 654.4,
+ "from": "build-portable-integrated-r1422",
+ "files": 1835,
+ "inMB": 1716.3,
+ "outMB": 655.1,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6037,9 +6037,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 34,
-  "lossless": 298,
-  "fromMB": 123.1,
-  "toMB": 63.3,
+  "lossless": 300,
+  "fromMB": 124,
+  "toMB": 64.1,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -7230,6 +7230,12 @@
     "to": 85694
    },
    {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/controls-board.png",
+    "mode": "lossless",
+    "from": 648734,
+    "to": 560814
+   },
+   {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/exp-frame.png",
     "mode": "lossless",
     "from": 100653,
@@ -7252,6 +7258,12 @@
     "mode": "lossless",
     "from": 94640,
     "to": 87708
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/move-info.png",
+    "mode": "lossless",
+    "from": 279818,
+    "to": 235302
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-art-r1409/move.png",
