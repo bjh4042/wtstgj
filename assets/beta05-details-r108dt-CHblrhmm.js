@@ -1,0 +1,1 @@
+import{O as e,o as t}from"./beta05-details-r108dt-C7eOyXdT.js";export{t as askQuantity,e as speciesCanvas};
