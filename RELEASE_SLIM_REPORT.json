@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1570",
- "files": 1875,
- "inMB": 1761.5,
- "outMB": 657.9,
+ "from": "build-portable-integrated-r1571",
+ "files": 1876,
+ "inMB": 1761.6,
+ "outMB": 658,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6114,9 +6114,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 38,
-  "lossless": 316,
+  "lossless": 317,
   "fromMB": 136.4,
-  "toMB": 69.2,
+  "toMB": 69.3,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -7827,6 +7827,12 @@
     "mode": "lossless",
     "from": 85399,
     "to": 78616
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_dundeok_grape.png",
+    "mode": "lossless",
+    "from": 73585,
+    "to": 65134
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_eco_dex.png",
