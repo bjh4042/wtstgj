@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1571",
- "files": 1876,
- "inMB": 1761.6,
- "outMB": 658,
+ "from": "build-portable-integrated-r1572",
+ "files": 1879,
+ "inMB": 1761.8,
+ "outMB": 658.2,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6114,9 +6114,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 38,
-  "lossless": 317,
-  "fromMB": 136.4,
-  "toMB": 69.3,
+  "lossless": 320,
+  "fromMB": 136.7,
+  "toMB": 69.5,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -7953,6 +7953,24 @@
     "mode": "lossless",
     "from": 61882,
     "to": 55476
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_litter_bottle.png",
+    "mode": "lossless",
+    "from": 75353,
+    "to": 65698
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_litter_fishing_line.png",
+    "mode": "lossless",
+    "from": 112087,
+    "to": 94234
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_litter_styrofoam.png",
+    "mode": "lossless",
+    "from": 90128,
+    "to": 74560
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/ui/beta05-items/ITEM_max_ether.png",
