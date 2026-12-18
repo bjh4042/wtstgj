@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1568",
- "files": 1873,
- "inMB": 1759.7,
- "outMB": 657.2,
+ "from": "build-portable-integrated-r1569",
+ "files": 1875,
+ "inMB": 1761.5,
+ "outMB": 657.9,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6093,6 +6093,20 @@
    "bytes": 5927,
    "servedAs": "assets/rc3/fonts/UPSTREAM_README.md",
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/PLAYER_FEMALE_XMAS.png",
+   "mb": 0.5,
+   "bytes": 492912,
+   "servedAs": "assets/xmas-costume/PLAYER_FEMALE_XMAS.png",
+   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/PLAYER_MALE_XMAS.png",
+   "mb": 0.4,
+   "bytes": 452796,
+   "servedAs": "assets/xmas-costume/PLAYER_MALE_XMAS.png",
+   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   }
  ],
  "kept": [],
@@ -6100,9 +6114,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 38,
-  "lossless": 314,
-  "fromMB": 135.5,
-  "toMB": 68.5,
+  "lossless": 316,
+  "fromMB": 136.4,
+  "toMB": 69.2,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -6817,6 +6831,18 @@
     "mode": "lossless",
     "from": 267390,
     "to": 241880
+   },
+   {
+    "file": "assets/xmas-costume/PLAYER_FEMALE_XMAS.png",
+    "mode": "lossless",
+    "from": 492912,
+    "to": 390344
+   },
+   {
+    "file": "assets/xmas-costume/PLAYER_MALE_XMAS.png",
+    "mode": "lossless",
+    "from": 452796,
+    "to": 362804
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/COAST.png",
@@ -8338,8 +8364,8 @@
  },
  "moduleTwins": {
   "note": "module-side copies whose root twin is shipped and that no resolver can request (r885); size = build bytes",
-  "count": 525,
-  "mb": 180.9,
+  "count": 527,
+  "mb": 181.8,
   "notUnderstood": [],
   "files": [
    {
@@ -10966,6 +10992,16 @@
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/rc3/fonts/UPSTREAM_README.md",
     "keptAs": "assets/rc3/fonts/UPSTREAM_README.md",
     "bytes": 5927
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/PLAYER_FEMALE_XMAS.png",
+    "keptAs": "assets/xmas-costume/PLAYER_FEMALE_XMAS.png",
+    "bytes": 492912
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/PLAYER_MALE_XMAS.png",
+    "keptAs": "assets/xmas-costume/PLAYER_MALE_XMAS.png",
+    "bytes": 452796
    }
   ]
  },
