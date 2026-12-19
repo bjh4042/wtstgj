@@ -552,6 +552,26 @@
       ],
       "footX": 37,
       "note": "r1533: D6 with only the arrow changed to the approved down arrow of D2 (pixels copied from the two approved faces) — R6 south end"
+    },
+    "D4D.png": {
+      "sha256": "f251a4a42b3aeccc44b107a0436df7abba47c8378df22c7ac354ede83c02edc1",
+      "bytes": 10749,
+      "size": [
+        74,
+        96
+      ],
+      "footX": 37,
+      "note": "r1581: D4 with only the arrow changed to the approved arrow of E1 (pixels copied from the two approved faces)"
+    },
+    "E3U.png": {
+      "sha256": "d4f5895aba669a1f1ff020ac07b42dc791a413da3c2dc3e451d63166e3134e33",
+      "bytes": 10303,
+      "size": [
+        82,
+        96
+      ],
+      "footX": 41,
+      "note": "r1581: E3 with only the arrow changed to the approved arrow of F6 (pixels copied from the two approved faces)"
     }
   },
   "extraFiles": {
