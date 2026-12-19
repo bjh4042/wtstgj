@@ -572,6 +572,36 @@
       ],
       "footX": 41,
       "note": "r1581: E3 with only the arrow changed to the approved arrow of F6 (pixels copied from the two approved faces)"
+    },
+    "B7U.png": {
+      "sha256": "44a438d2d66260d958b6c863f91f1ad6b3f7a8af0898746e57288df039593ab8",
+      "bytes": 9675,
+      "size": [
+        71,
+        96
+      ],
+      "footX": 35,
+      "note": "r1583: B7 with only the arrow changed to the approved arrow of A8 (pixels copied from the two approved faces)"
+    },
+    "D8R.png": {
+      "sha256": "3fbd6c3ed204e500ae507d09004409d38604bcada928c8b046b41d90bfb5002a",
+      "bytes": 10263,
+      "size": [
+        74,
+        96
+      ],
+      "footX": 37,
+      "note": "r1583: D8 with only the arrow changed to the approved arrow of F5 (pixels copied from the two approved faces)"
+    },
+    "F3U.png": {
+      "sha256": "378252ebebe6f916676e19cf8df8de8817e8c948af89c7753cfc896a5f1173b6",
+      "bytes": 10483,
+      "size": [
+        68,
+        96
+      ],
+      "footX": 34,
+      "note": "r1583: F3 with only the arrow changed to the approved arrow of D8 (pixels copied from the two approved faces)"
     }
   },
   "extraFiles": {

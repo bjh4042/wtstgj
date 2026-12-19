@@ -1,7 +1,7 @@
 {
- "from": "build-portable-integrated-r1582",
- "files": 1881,
- "inMB": 1761.9,
+ "from": "build-portable-integrated-r1583",
+ "files": 1884,
+ "inMB": 1761.8,
  "outMB": 658.3,
  "dropped": [
   {
@@ -1659,7 +1659,7 @@
   {
    "file": "s1-field-native/wetland.png",
    "mb": 12.6,
-   "bytes": 13253093,
+   "bytes": 13213296,
    "servedAs": "s1-field-native/wetland.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1694,7 +1694,7 @@
   {
    "file": "s1-field-native/s7hub.png",
    "mb": 16.4,
-   "bytes": 17198893,
+   "bytes": 17200135,
    "servedAs": "s1-field-native/s7hub.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1708,7 +1708,7 @@
   {
    "file": "s1-field-native/s9route.png",
    "mb": 6.8,
-   "bytes": 7159490,
+   "bytes": 7156839,
    "servedAs": "s1-field-native/s9route.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1722,7 +1722,7 @@
   {
    "file": "s1-field-native/posthub.png",
    "mb": 6.5,
-   "bytes": 6866262,
+   "bytes": 6795859,
    "servedAs": "s1-field-native/posthub.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1792,7 +1792,7 @@
   {
    "file": "s1-field-native/s8coral.png",
    "mb": 6.7,
-   "bytes": 7042744,
+   "bytes": 7066207,
    "servedAs": "s1-field-native/s8coral.webp",
    "reason": "webp copy present, sha matches"
   },
@@ -1876,7 +1876,7 @@
   {
    "file": "s1-field-native/s3aju.png",
    "mb": 7,
-   "bytes": 7391631,
+   "bytes": 7376692,
    "servedAs": "s1-field-native/s3aju.webp",
    "reason": "webp copy present, sha matches"
   },
