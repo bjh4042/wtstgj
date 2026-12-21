@@ -1,8 +1,8 @@
 {
- "from": "build-portable-integrated-r1585",
- "files": 1885,
- "inMB": 1761.8,
- "outMB": 658.3,
+ "from": "build-portable-integrated-r1586",
+ "files": 1886,
+ "inMB": 1762.6,
+ "outMB": 658.6,
  "dropped": [
   {
    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/music/credits.wav",
@@ -6107,6 +6107,13 @@
    "bytes": 452796,
    "servedAs": "assets/xmas-costume/PLAYER_MALE_XMAS.png",
    "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
+  },
+  {
+   "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/REINDEER_XMAS.png",
+   "mb": 0.4,
+   "bytes": 444883,
+   "servedAs": "assets/xmas-costume/REINDEER_XMAS.png",
+   "reason": "module-side twin of a shipped root copy; no module-side resolver, page or stylesheet can request it (r885)"
   }
  ],
  "kept": [],
@@ -6114,9 +6121,9 @@
  "webp": {
   "note": "PNG re-encoded as WebP under the same name (r400); the build folder keeps the original bytes",
   "lossy": 38,
-  "lossless": 320,
-  "fromMB": 136.7,
-  "toMB": 69.5,
+  "lossless": 321,
+  "fromMB": 137.1,
+  "toMB": 69.9,
   "files": [
    {
     "file": "assets/approved-battle-backgrounds/CAVE.png",
@@ -6843,6 +6850,12 @@
     "mode": "lossless",
     "from": 452796,
     "to": 362804
+   },
+   {
+    "file": "assets/xmas-costume/REINDEER_XMAS.png",
+    "mode": "lossless",
+    "from": 444883,
+    "to": 369750
    },
    {
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/approved-battle-backgrounds/COAST.png",
@@ -8388,8 +8401,8 @@
  },
  "moduleTwins": {
   "note": "module-side copies whose root twin is shipped and that no resolver can request (r885); size = build bytes",
-  "count": 527,
-  "mb": 181.8,
+  "count": 528,
+  "mb": 182.2,
   "notUnderstood": [],
   "files": [
    {
@@ -11026,6 +11039,11 @@
     "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/PLAYER_MALE_XMAS.png",
     "keptAs": "assets/xmas-costume/PLAYER_MALE_XMAS.png",
     "bytes": 452796
+   },
+   {
+    "file": "__source_layout/native_world_selected_s9_boss_source_r3/source/assets/xmas-costume/REINDEER_XMAS.png",
+    "keptAs": "assets/xmas-costume/REINDEER_XMAS.png",
+    "bytes": 444883
    }
   ]
  },
